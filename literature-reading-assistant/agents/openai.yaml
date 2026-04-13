@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Reading Assistant"
+  short_description: "Structured academic paper reading guidance"
+  default_prompt: "Use $literature-reading-assistant to turn this paper into an eight-field reading note with critical judgment."
